@@ -5,7 +5,7 @@
 <h1 align="center">Android Degoogliser</h1>
 
 <p align="center">
-  Modern, 80bee-inspired ADB desktop GUI for managing, removing, and restoring Google services on Android (user 0).
+  Modern, ADB desktop GUI for managing, removing, and restoring Google services on Android (user 0).
 </p>
 
 ---
